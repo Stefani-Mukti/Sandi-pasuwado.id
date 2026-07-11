@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SANDI.ID — Modern Websites That Make Your Business Look Professional</title>
+<meta name="description" content="Sandi Pasuwado — Website Designer &amp; Front-End Developer. Premium, responsive websites for businesses that want to look professional online.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<header class="navbar" id="navbar">
+  <div class="container navbar__inner">
+    <a href="#home" class="brand">
+      <span class="brand__mark" aria-hidden="true">
+        <svg width="30" height="30" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M4 22C9 10 14 6 26 6" stroke="url(#gradMark)" stroke-width="2.4" stroke-linecap="round"/>
+          <path d="M4 16C9 7 15 4 24 4" stroke="url(#gradMark2)" stroke-width="1.6" stroke-linecap="round" opacity="0.55"/>
+          <defs>
+            <linearGradient id="gradMark" x1="4" y1="22" x2="26" y2="6" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#D63447"/>
+              <stop offset="1" stop-color="#6E1423"/>
+            </linearGradient>
+            <linearGradient id="gradMark2" x1="4" y1="16" x2="24" y2="4" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#D63447"/>
+              <stop offset="1" stop-color="#3B0E1E"/>
+            </linearGradient>
+          </defs>
+        </svg>
+      </span>
+      <span class="brand__name">SANDI<span class="brand__dot">.ID</span></span>
+    </a>
+
+    <nav class="nav" id="primaryNav">
+      <ul class="nav__list">
+        <li><a href="#home" class="nav__link active">Home</a></li>
+        <li><a href="#about" class="nav__link">About</a></li>
+        <li><a href="#services" class="nav__link">Services</a></li>
+        <li><a href="#portfolio" class="nav__link">Portfolio</a></li>
+        <li><a href="#pricing" class="nav__link">Pricing</a></li>
+        <li><a href="#faq" class="nav__link">FAQ</a></li>
+        <li><a href="#contact" class="nav__link">Contact</a></li>
+      </ul>
+    </nav>
+
+    <a href="https://wa.me/62895623004301" target="_blank" rel="noopener" class="btn btn--primary btn--sm navbar__cta">Free Consultation</a>
+
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="primaryNav">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="home">
+  <div class="hero__waves" aria-hidden="true">
+    <svg viewBox="0 0 1600 900" preserveAspectRatio="none">
+      <path d="M-100 650C150 500 300 750 550 600S950 350 1200 500 1550 350 1700 450" stroke="url(#waveGrad1)" stroke-width="1.5" fill="none" opacity="0.5"/>
+      <path d="M-100 700C150 560 320 800 560 660S960 420 1220 560 1560 420 1720 520" stroke="url(#waveGrad2)" stroke-width="1" fill="none" opacity="0.35"/>
+      <path d="M-100 600C180 430 340 700 600 540S1000 280 1260 430 1600 280 1760 400" stroke="url(#waveGrad1)" stroke-width="1" fill="none" opacity="0.25"/>
+      <defs>
+        <linearGradient id="waveGrad1" x1="0" y1="0" x2="1600" y2="900" gradientUnits="userSpaceOnUse">
+          <stop stop-color="#D63447"/>
+          <stop offset="1" stop-color="#3B0E1E"/>
+        </linearGradient>
+        <linearGradient id="waveGrad2" x1="0" y1="900" x2="1600" y2="0" gradientUnits="userSpaceOnUse">
+          <stop stop-color="#6E1423"/>
+          <stop offset="1" stop-color="#D63447"/>
+        </linearGradient>
+      </defs>
+    </svg>
+  </div>
+
+  <div class="container hero__inner">
+    <div class="hero__content" data-reveal>
+      <p class="eyebrow">Website Designer &amp; Front-End Developer</p>
+      <h1 class="hero__title">Modern Websites That Make Your Business Look <span class="text-gradient">Professional</span></h1>
+      <p class="hero__desc">I design and build clean, fast, and responsive websites that turn first-time visitors into customers who trust you — from landing pages to full company profiles.</p>
+      <div class="hero__actions">
+        <a href="#portfolio" class="btn btn--primary">View Portfolio</a>
+        <a href="https://wa.me/62895623004301" target="_blank" rel="noopener" class="btn btn--ghost">Free Consultation</a>
+      </div>
+      <div class="hero__stats">
+        <div class="hero__stat"><span class="hero__stat-num" data-count="3">0</span><span class="hero__stat-label">Projects Shipped</span></div>
+        <div class="hero__stat"><span class="hero__stat-num" data-count="100">0</span><span class="hero__stat-label">% Responsive</span></div>
+        <div class="hero__stat"><span class="hero__stat-num" data-count="24">0</span><span class="hero__stat-label">Hr Response Time</span></div>
+      </div>
+    </div>
+
+    <div class="hero__visual" data-reveal>
+      <div class="browser-stack">
+        <div class="browser-mock browser-mock--back">
+          <div class="browser-mock__bar">
+            <span class="dot dot--red"></span><span class="dot dot--yellow"></span><span class="dot dot--green"></span>
+          </div>
+          <div class="browser-mock__body browser-mock__body--sketch">
+            <div class="sketch-line w-70"></div>
+            <div class="sketch-line w-40"></div>
+            <div class="sketch-block"></div>
+          </div>
+        </div>
+        <div class="browser-mock browser-mock--front">
+          <div class="browser-mock__bar">
+            <span class="dot dot--red"></span><span class="dot dot--yellow"></span><span class="dot dot--green"></span>
+            <span class="browser-mock__url">sandi.id</span>
+          </div>
+          <div class="browser-mock__body browser-mock__body--hero logo-showcase">
+            <svg class="logo-showcase__mark" width="120" height="120" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M4 22C9 10 14 6 26 6" stroke="url(#gradHero)" stroke-width="2.4" stroke-linecap="round"/>
+              <path d="M4 16C9 7 15 4 24 4" stroke="url(#gradHero2)" stroke-width="1.6" stroke-linecap="round" opacity="0.6"/>
+              <defs>
+                <linearGradient id="gradHero" x1="4" y1="22" x2="26" y2="6" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#FFFFFF"/>
+                  <stop offset="1" stop-color="#F3B7C0"/>
+                </linearGradient>
+                <linearGradient id="gradHero2" x1="4" y1="16" x2="24" y2="4" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#FFFFFF"/>
+                  <stop offset="1" stop-color="#F3B7C0"/>
+                </linearGradient>
+              </defs>
+            </svg>
+            <span class="logo-showcase__name">SANDI<span class="logo-showcase__dot">.ID</span></span>
+            <span class="logo-showcase__tag">Website Designer &amp; Front-End Developer</span>
+          </div>
+        </div>
+        <div class="floating-chip floating-chip--1">✓ Responsive Design</div>
+        <div class="floating-chip floating-chip--2">✓ SEO Ready</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section class="about section" id="about">
+  <div class="container about__grid">
+    <div class="about__photo" data-reveal>
+      <div class="about__photo-frame">
+        <img src="assets/images/sandi-profile.jpeg" alt="Sandi Pasuwado, Website Designer and Front-End Developer" loading="lazy">
+      </div>
+      <div class="about__photo-badge">
+        <strong>Est. 2023</strong>
+        <span>Yogyakarta, Indonesia</span>
+      </div>
+    </div>
+
+    <div class="about__content" data-reveal>
+      <p class="eyebrow">About Me</p>
+      <h2 class="section__title">Hi, I'm Sandi Pasuwado</h2>
+      <p class="about__role">Website Designer &amp; Front-End Developer</p>
+      <p class="about__text">I help businesses turn a simple idea into a website that actually builds trust — the kind of site a visitor scrolls through and thinks, "these people know what they're doing."</p>
+      <p class="about__text">Every project starts with your story: who you serve, what makes you different, and what a first-time visitor needs to see in the first five seconds. Clean design and solid code do the rest.</p>
+
+      <div class="feature-grid">
+        <div class="feature-card"><span class="feature-card__icon" aria-hidden="true">📱</span><span>Responsive Design</span></div>
+        <div class="feature-card"><span class="feature-card__icon" aria-hidden="true">⚡</span><span>Fast Performance</span></div>
+        <div class="feature-card"><span class="feature-card__icon" aria-hidden="true">🔍</span><span>SEO Ready</span></div>
+        <div class="feature-card"><span class="feature-card__icon" aria-hidden="true">💬</span><span>Easy Communication</span></div>
+        <div class="feature-card"><span class="feature-card__icon" aria-hidden="true">🎯</span><span>Personalized Service</span></div>
+        <div class="feature-card"><span class="feature-card__icon" aria-hidden="true">♾️</span><span>Lifetime Consultation</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SERVICES ================= -->
+<section class="services section section--tint" id="services">
+  <div class="container">
+    <div class="section__head" data-reveal>
+      <p class="eyebrow">Services</p>
+      <h2 class="section__title">What I Can Build For You</h2>
+      <p class="section__sub">Three focused offers, each built to fit exactly what stage your business is at.</p>
+    </div>
+
+    <div class="service-grid">
+      <article class="service-card" data-reveal>
+        <span class="service-card__icon" aria-hidden="true">🖥️</span>
+        <h3>Landing Page</h3>
+        <p>A single, focused page built to convert — perfect for promotions, product launches, or a simple online presence.</p>
+        <a href="#pricing" class="service-card__cta">See pricing →</a>
+      </article>
+
+      <article class="service-card service-card--highlight" data-reveal>
+        <span class="service-card__badge">Most requested</span>
+        <span class="service-card__icon" aria-hidden="true">🏢</span>
+        <h3>Company Profile Website</h3>
+        <p>A complete multi-page site that presents your business, services, and portfolio with full credibility.</p>
+        <a href="#pricing" class="service-card__cta">See pricing →</a>
+      </article>
+
+      <article class="service-card" data-reveal>
+        <span class="service-card__icon" aria-hidden="true">⚙️</span>
+        <h3>Custom Website</h3>
+        <p>Need a booking system, dashboard, or membership area? I build custom features tailored to your workflow.</p>
+        <a href="#pricing" class="service-card__cta">See pricing →</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= WHY CHOOSE ME ================= -->
+<section class="why section" id="why">
+  <div class="container">
+    <div class="section__head" data-reveal>
+      <p class="eyebrow">Why Work With Me</p>
+      <h2 class="section__title">Built To Make Your Business Look Its Best</h2>
+    </div>
+
+    <div class="why-grid">
+      <div class="why-card" data-reveal><span class="why-card__icon" aria-hidden="true">⚡</span><h3>Fast Loading</h3><p>Optimized code and images so your site feels instant, on any connection.</p></div>
+      <div class="why-card" data-reveal><span class="why-card__icon" aria-hidden="true">📐</span><h3>Responsive Design</h3><p>Looks and works perfectly from a small phone to a large desktop monitor.</p></div>
+      <div class="why-card" data-reveal><span class="why-card__icon" aria-hidden="true">✨</span><h3>Premium UI</h3><p>Thoughtful layout, spacing, and typography — never a generic template.</p></div>
+      <div class="why-card" data-reveal><span class="why-card__icon" aria-hidden="true">🔍</span><h3>SEO Ready</h3><p>Clean semantic structure that helps your business get found on Google.</p></div>
+      <div class="why-card" data-reveal><span class="why-card__icon" aria-hidden="true">💬</span><h3>Easy Communication</h3><p>Straightforward updates over WhatsApp — no confusing back-and-forth.</p></div>
+      <div class="why-card" data-reveal><span class="why-card__icon" aria-hidden="true">🛠️</span><h3>Lifetime Support</h3><p>Questions after launch? I stay reachable for consultation, always.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PROCESS ================= -->
+<section class="process section section--tint" id="process">
+  <div class="container">
+    <div class="section__head" data-reveal>
+      <p class="eyebrow">Working Process</p>
+      <h2 class="section__title">From First Chat To Launch</h2>
+    </div>
+
+    <ol class="timeline" data-reveal>
+      <li class="timeline__step">
+        <span class="timeline__icon" aria-hidden="true">🔎</span>
+        <h3>Discovery</h3>
+        <p>We talk through your business, your goals, and what your site needs to do.</p>
+      </li>
+      <li class="timeline__step">
+        <span class="timeline__icon" aria-hidden="true">🎨</span>
+        <h3>Design</h3>
+        <p>I design a layout that fits your brand and shows you the direction before any code.</p>
+      </li>
+      <li class="timeline__step">
+        <span class="timeline__icon" aria-hidden="true">💻</span>
+        <h3>Development</h3>
+        <p>Your design gets built into a fast, responsive, real working website.</p>
+      </li>
+      <li class="timeline__step">
+        <span class="timeline__icon" aria-hidden="true">🔁</span>
+        <h3>Revision</h3>
+        <p>We fine-tune details together until every section feels right.</p>
+      </li>
+      <li class="timeline__step">
+        <span class="timeline__icon" aria-hidden="true">🚀</span>
+        <h3>Launch</h3>
+        <p>Your site goes live, with deployment handled and support ready after.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ================= PORTFOLIO ================= -->
+<section class="portfolio section" id="portfolio">
+  <div class="container">
+    <div class="section__head" data-reveal>
+      <p class="eyebrow">Portfolio</p>
+      <h2 class="section__title">Recent Work</h2>
+      <p class="section__sub">A closer look at three businesses that needed a website they could trust their name to.</p>
+    </div>
+
+    <!-- Project 1 -->
+    <article class="case" data-reveal>
+      <div class="case__media">
+        <div class="browser-mock browser-mock--case float-slow">
+          <div class="browser-mock__bar">
+            <span class="dot dot--red"></span><span class="dot dot--yellow"></span><span class="dot dot--green"></span>
+            <span class="browser-mock__url">mandiraheritage.id</span>
+          </div>
+          <div class="browser-mock__body">
+            <img src="assets/images/mandira-desktop.jpeg" alt="Mandira Heritage company profile website homepage" loading="lazy">
+          </div>
+        </div>
+      </div>
+      <div class="case__content">
+        <span class="case__category">Company Profile Website</span>
+        <h3 class="case__title">Mandira Heritage</h3>
+        <p class="case__desc">A cultural heritage consultancy needed a site that felt as credible as the institutions it works with — museums, universities, and government bodies. The design leans on archival texture, warm gold accents, and an editorial layout to communicate authority without feeling corporate.</p>
+        <ul class="case__tags">
+          <li>Multi-page</li><li>Custom UI</li><li>Portfolio filter</li><li>Product catalog</li>
+        </ul>
+        <!-- TODO: replace href="#" below with this project's live URL -->
+        <a href="https://stefani-mukti.github.io/Mandira-Heritage-Group/" target="_blank" rel="noopener" class="btn btn--outline btn--visit" title="https://stefani-mukti.github.io/Mandira-Heritage-Group/">View This Website</a>
+      </div>
+    </article>
+
+    <!-- Project 2 -->
+    <article class="case case--reverse" data-reveal>
+      <div class="case__media">
+        <div class="browser-mock browser-mock--case float-slow-delay">
+          <div class="browser-mock__bar">
+            <span class="dot dot--red"></span><span class="dot dot--yellow"></span><span class="dot dot--green"></span>
+            <span class="browser-mock__url">kilatlaundry.id</span>
+          </div>
+          <div class="browser-mock__body">
+            <img src="assets/images/kilat-laundry-desktop.jpeg" alt="Kilat Laundry company profile website homepage" loading="lazy">
+          </div>
+        </div>
+      </div>
+      <div class="case__content">
+        <span class="case__category">Company Profile Website</span>
+        <h3 class="case__title">Kilat Laundry</h3>
+        <p class="case__desc">Before this site, Kilat Laundry's pricing and pickup process were scattered across chats and social posts. The new site puts pricing, service area, and a one-tap WhatsApp order flow front and center, so customers know exactly what to expect before they even message.</p>
+        <ul class="case__tags">
+          <li>WhatsApp ordering</li><li>Pricing tables</li><li>Service area map</li><li>FAQ</li>
+        </ul>
+        <!-- TODO: replace href="#" below with this project's live URL -->
+        <a href="https://stefani-mukti.github.io/Kilat-Laundry/" target="_blank" rel="noopener" class="btn btn--outline btn--visit" title="https://stefani-mukti.github.io/Kilat-Laundry/">View This Website</a>
+      </div>
+    </article>
+
+    <!-- Project 3 -->
+    <article class="case" data-reveal>
+      <div class="case__media">
+        <div class="browser-mock browser-mock--case float-slow">
+          <div class="browser-mock__bar">
+            <span class="dot dot--red"></span><span class="dot dot--yellow"></span><span class="dot dot--green"></span>
+            <span class="browser-mock__url">lumiere-aesthetic.com</span>
+          </div>
+          <div class="browser-mock__body">
+            <img src="assets/images/lumiere-desktop.jpeg" alt="Lumiere aesthetic clinic landing page homepage" loading="lazy">
+          </div>
+        </div>
+      </div>
+      <div class="case__content">
+        <span class="case__category">Landing Page</span>
+        <h3 class="case__title">Lumiere</h3>
+        <p class="case__desc">A private aesthetic clinic wanted a page that felt as considered as the treatments themselves — quiet, dark, and precise, rather than the bright clinical look most competitors use. Every section builds toward one action: booking a consultation.</p>
+        <ul class="case__tags">
+          <li>Editorial layout</li><li>Dark theme</li><li>Booking CTA</li><li>FAQ accordion</li>
+        </ul>
+        <!-- TODO: replace href="#" below with this project's live URL -->
+        <a href="https://stefani-mukti.github.io/Lumi-re/" target="_blank" rel="noopener" class="btn btn--outline btn--visit" title="https://stefani-mukti.github.io/Lumi-re/">View This Website</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ================= PRICING ================= -->
+<section class="pricing section section--tint" id="pricing">
+  <div class="container">
+    <div class="section__head" data-reveal>
+      <p class="eyebrow">Pricing</p>
+      <h2 class="section__title">Simple, Honest Packages</h2>
+      <p class="section__sub">Starting prices — final cost depends on pages, features, and how ready your content is.</p>
+    </div>
+
+    <div class="pricing-grid">
+      <div class="price-card" data-reveal>
+        <h3>Landing Page</h3>
+        <div class="price-card__price"><span class="price-card__old">Rp 1.000.000</span><span class="price-card__new">Rp 700K</span></div>
+        <p class="price-card__note">Starting price</p>
+        <ul class="price-card__list">
+          <li>1 custom landing page</li>
+          <li>Responsive design</li>
+          <li>Up to 6 sections</li>
+          <li>WhatsApp integration</li>
+          <li>Contact form</li>
+          <li>Basic SEO setup</li>
+          <li>Deployment assistance</li>
+          <li>3–5 day delivery</li>
+          <li class="price-card__free">Free domain (1 yr) &amp; logo design</li>
+        </ul>
+        <a href="https://wa.me/62895623004301" target="_blank" rel="noopener" class="btn btn--outline btn--block">Choose Landing Page</a>
+      </div>
+
+      <div class="price-card price-card--popular" data-reveal>
+        <span class="price-card__badge">Most Popular</span>
+        <h3>Company Profile</h3>
+        <div class="price-card__price"><span class="price-card__old">Rp 1.700.000</span><span class="price-card__new">Rp 1.2 juta</span></div>
+        <p class="price-card__note">Starting price</p>
+        <ul class="price-card__list">
+          <li>Up to 5 pages</li>
+          <li>Custom UI design</li>
+          <li>Responsive design</li>
+          <li>Gallery section</li>
+          <li>Contact form</li>
+          <li>Google Maps integration</li>
+          <li>WhatsApp integration</li>
+          <li>Basic SEO</li>
+          <li>Deployment assistance</li>
+          <li>3–7 day delivery</li>
+          <li class="price-card__free">Free domain (1 yr) &amp; logo design</li>
+        </ul>
+        <a href="https://wa.me/62895623004301" target="_blank" rel="noopener" class="btn btn--primary btn--block">Choose Company Profile</a>
+      </div>
+
+      <div class="price-card" data-reveal>
+        <h3>Custom Website</h3>
+        <div class="price-card__price"><span class="price-card__new">Negotiable</span></div>
+        <p class="price-card__note">Need something more specific?</p>
+        <ul class="price-card__list">
+          <li>Booking system</li>
+          <li>Dashboard</li>
+          <li>Membership area</li>
+          <li>Blog</li>
+          <li>Custom features</li>
+          <li>Custom timeline</li>
+        </ul>
+        <a href="https://wa.me/62895623004301" target="_blank" rel="noopener" class="btn btn--outline btn--block">Discuss Your Project</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section class="faq section" id="faq">
+  <div class="container faq__inner">
+    <div class="section__head" data-reveal>
+      <p class="eyebrow">FAQ</p>
+      <h2 class="section__title">Good To Know</h2>
+    </div>
+
+    <div class="accordion" data-reveal>
+      <div class="accordion__item">
+        <button class="accordion__trigger" aria-expanded="false">
+          <span>How long does a project take?</span>
+          <span class="accordion__icon" aria-hidden="true">+</span>
+        </button>
+        <div class="accordion__panel">
+          <p>A landing page usually takes 3–5 days, and a company profile website 3–7 days, depending on how quickly content and feedback come back to me.</p>
+        </div>
+      </div>
+      <div class="accordion__item">
+        <button class="accordion__trigger" aria-expanded="false">
+          <span>What do you need from me to get started?</span>
+          <span class="accordion__icon" aria-hidden="true">+</span>
+        </button>
+        <div class="accordion__panel">
+          <p>Just your business details, logo (if you have one), any text or photos you'd like included, and a rough idea of what you want visitors to do on your site. I'll guide you through the rest.</p>
+        </div>
+      </div>
+      <div class="accordion__item">
+        <button class="accordion__trigger" aria-expanded="false">
+          <span>Do you offer revisions?</span>
+          <span class="accordion__icon" aria-hidden="true">+</span>
+        </button>
+        <div class="accordion__panel">
+          <p>Yes. Every package includes a revision round before launch, and I stay reachable afterward for lifetime consultation on smaller tweaks.</p>
+        </div>
+      </div>
+      <div class="accordion__item">
+        <button class="accordion__trigger" aria-expanded="false">
+          <span>Will my website work well on mobile?</span>
+          <span class="accordion__icon" aria-hidden="true">+</span>
+        </button>
+        <div class="accordion__panel">
+          <p>Every site I build is fully responsive and tested across mobile, tablet, and desktop before it goes live — no exceptions.</p>
+        </div>
+      </div>
+      <div class="accordion__item">
+        <button class="accordion__trigger" aria-expanded="false">
+          <span>Can you help with hosting and a domain?</span>
+          <span class="accordion__icon" aria-hidden="true">+</span>
+        </button>
+        <div class="accordion__panel">
+          <p>Yes, I handle deployment assistance for every package, and Landing Page and Company Profile packages include a free domain for the first year.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section class="contact section" id="contact">
+  <div class="contact__waves" aria-hidden="true">
+    <svg viewBox="0 0 1600 500" preserveAspectRatio="none">
+      <path d="M-100 300C200 150 400 400 700 250S1200 80 1700 220" stroke="url(#waveGradContact)" stroke-width="1.4" fill="none" opacity="0.5"/>
+      <defs>
+        <linearGradient id="waveGradContact" x1="0" y1="0" x2="1600" y2="500" gradientUnits="userSpaceOnUse">
+          <stop stop-color="#D63447"/>
+          <stop offset="1" stop-color="#3B0E1E"/>
+        </linearGradient>
+      </defs>
+    </svg>
+  </div>
+
+  <div class="container contact__inner">
+    <div class="contact__intro" data-reveal>
+      <p class="eyebrow eyebrow--light">Contact</p>
+      <h2 class="contact__title">Let's Build Something Amazing Together</h2>
+      <p class="contact__desc">Tell me a little about your business and what you need — I usually reply within a day.</p>
+
+      <div class="contact__links">
+        <a href="https://wa.me/62895623004301" target="_blank" rel="noopener" class="contact__link">
+          <span class="contact__link-icon" aria-hidden="true">💬</span>
+          <span><strong>WhatsApp</strong><br>+62 895-6230-04301</span>
+        </a>
+        <a href="mailto:sandipasuwado@gmail.com" class="contact__link">
+          <span class="contact__link-icon" aria-hidden="true">✉️</span>
+          <span><strong>Email</strong><br>sandipasuwado@gmail.com</span>
+        </a>
+        <a href="https://instagram.com/sandipasuwado.id" target="_blank" rel="noopener" class="contact__link">
+          <span class="contact__link-icon" aria-hidden="true">📷</span>
+          <span><strong>Instagram</strong><br>@sandipasuwado.id</span>
+        </a>
+      </div>
+    </div>
+
+    <form class="contact__form" id="contactForm" data-reveal>
+      <div class="form__row">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" placeholder="Your full name" required>
+      </div>
+      <div class="form__row">
+        <label for="email">Email or WhatsApp</label>
+        <input type="text" id="email" name="email" placeholder="How can I reach you?" required>
+      </div>
+      <div class="form__row">
+        <label for="service">What do you need?</label>
+        <select id="service" name="service">
+          <option>Landing Page</option>
+          <option>Company Profile Website</option>
+          <option>Custom Website</option>
+          <option>Not sure yet</option>
+        </select>
+      </div>
+      <div class="form__row">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4" placeholder="Tell me about your business and what you're looking for"></textarea>
+      </div>
+      <button type="submit" class="btn btn--primary btn--block">Send Message</button>
+      <p class="form__status" id="formStatus" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+  <div class="container footer__inner">
+    <div class="footer__brand">
+      <span class="brand__name brand__name--footer">SANDI<span class="brand__dot">.ID</span></span>
+      <p>Modern, responsive websites for businesses that want to look professional online.</p>
+    </div>
+
+    <div class="footer__col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="footer__col">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="#services">Landing Page</a></li>
+        <li><a href="#services">Company Profile Website</a></li>
+        <li><a href="#services">Custom Website</a></li>
+      </ul>
+    </div>
+
+    <div class="footer__col">
+      <h4>Portfolio</h4>
+      <ul>
+        <li><a href="#portfolio">Mandira Heritage</a></li>
+        <li><a href="#portfolio">Kilat Laundry</a></li>
+        <li><a href="#portfolio">Lumiere</a></li>
+      </ul>
+    </div>
+
+    <div class="footer__col">
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="https://wa.me/62895623004301" target="_blank" rel="noopener">WhatsApp</a></li>
+        <li><a href="mailto:sandipasuwado@gmail.com">Email</a></li>
+        <li><a href="https://instagram.com/sandipasuwado.id" target="_blank" rel="noopener">Instagram</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer__bottom">
+    <p>&copy; <span id="year"></span> Sandi.id — Sandi Pasuwado. All rights reserved.</p>
+  </div>
+</footer>
+
+<a href="https://wa.me/62895623004301" target="_blank" rel="noopener" class="whatsapp-fab" aria-label="Chat on WhatsApp">💬</a>
+
+<script src="js/script.js"></script>
+</body>
+</html>
